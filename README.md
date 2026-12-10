@@ -5,6 +5,7 @@
 - **Component:** `/var/www/html/cluster.php`
 - **Severity:** P1 (Critical)
 - **Status:** Fixed and disclosed (October 2026)
+- **Recognition:** [NASA VDP Letter of Recognition (PDF)](./VDP_20Letter_20of_20Recognition_20-_20ServerConnection-2.pdf)
 
 ## Overview
 
